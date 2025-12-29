@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/Downloads/PrismatrixEngine/build/cmake_install.cmake",
+		"E:/Downloads/PrismatrixEngine/build/external/glfw/cmake_install.cmake",
+		"E:/Downloads/PrismatrixEngine/build/external/glfw/src/cmake_install.cmake",
+		"E:/Downloads/PrismatrixEngine/build/external/glfw/docs/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

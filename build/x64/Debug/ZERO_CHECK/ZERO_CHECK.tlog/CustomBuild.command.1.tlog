@@ -1,0 +1,10 @@
+^E:\DOWNLOADS\PRISMATRIXENGINE\BUILD\CMAKEFILES\D099FC8087D4A5A0A0E303CA1E69FF32\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/Downloads/PrismatrixEngine -BE:/Downloads/PrismatrixEngine/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file E:/Downloads/PrismatrixEngine/build/PrismatrixEngine.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

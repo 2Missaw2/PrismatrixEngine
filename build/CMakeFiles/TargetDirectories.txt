@@ -1,0 +1,12 @@
+E:/Downloads/PrismatrixEngine/build/CMakeFiles/glad.dir
+E:/Downloads/PrismatrixEngine/build/CMakeFiles/PrismatrixEngine.dir
+E:/Downloads/PrismatrixEngine/build/CMakeFiles/INSTALL.dir
+E:/Downloads/PrismatrixEngine/build/CMakeFiles/ALL_BUILD.dir
+E:/Downloads/PrismatrixEngine/build/CMakeFiles/ZERO_CHECK.dir
+E:/Downloads/PrismatrixEngine/build/external/glfw/CMakeFiles/uninstall.dir
+E:/Downloads/PrismatrixEngine/build/external/glfw/CMakeFiles/INSTALL.dir
+E:/Downloads/PrismatrixEngine/build/external/glfw/CMakeFiles/ALL_BUILD.dir
+E:/Downloads/PrismatrixEngine/build/external/glfw/src/CMakeFiles/glfw.dir
+E:/Downloads/PrismatrixEngine/build/external/glfw/src/CMakeFiles/update_mappings.dir
+E:/Downloads/PrismatrixEngine/build/external/glfw/src/CMakeFiles/INSTALL.dir
+E:/Downloads/PrismatrixEngine/build/external/glfw/docs/CMakeFiles/INSTALL.dir
